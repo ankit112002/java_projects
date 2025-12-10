@@ -1,0 +1,38 @@
+package in.sp.controller;
+
+import java.io.IOException;
+import java.sql.Connection;
+
+import javax.servlet.ServletException;
+import javax.servlet.annotation.WebServlet;
+import javax.servlet.http.HttpServlet;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
+
+import in.sp.model.MyModel;
+
+
+@WebServlet("/loginform")
+public class Loginctrl extends HttpServlet {
+	private static final long serialVersionUID = 1L;
+
+    public Loginctrl() {
+        // TODO Auto-generated constructor stub
+    }
+
+
+	protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+		String email=request.getParameter("id");
+		String pass=request.getParameter("pass");
+		
+		try {
+			MyModel model=new MyModel();
+			Connection con=createConnection();
+		} catch (Exception e) {
+			// TODO: handle exception
+		}
+
+		 
+	}
+
+}
